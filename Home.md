@@ -1,3 +1,5 @@
+Hi my name is Iyanu and this is my technical writing portfolio :)
+
 This portfolio is a collection of samples designed to demonstrate how I approach technical writing as a practice rooted in **clarity, structure, and user empathy**. Each piece focuses on a different core skill required of technical writers working with product, engineering, design, and marketing teams.
 
 This portfolio highlights how I adapt my tone for different audiences, and choose formats that best support understanding.
