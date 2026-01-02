@@ -4,79 +4,14 @@ This portfolio highlights how I adapt my tone for different audiences, and choos
 
 ---
 
-# What You’ll Find Here
+# Table of Contents
 
-Each folder in this repository represents a distinct technical writing competency:
-
-### 1. Product & Feature Documentation
-
-Clear, user-facing explanations of product features, focused on onboarding, usability, and real-world use cases.
-
-**What this shows:**
-
-* Ability to document software features from a user’s perspective
-* Clear step-by-step instructional writing
-* Awareness of edge cases and common user errors
-
----
-
-### 2. UX Writing & Microcopy
-
-Short-form interface copy designed to guide users, reduce friction, and improve usability.
-
-**What this shows:**
-
-* User-centered thinking
-* Precision in language
-* Understanding of tone, accessibility, and context
-
----
-
-### 3. Visual & Conceptual Explanations
-
-Infographic-style explanations of technical concepts using simple language and visual structure.
-
-**What this shows:**
-
-* Ability to explain systems without unnecessary jargon
-* Visual communication skills
-* Conceptual clarity
-
----
-
-### 4. Video Script & Multimedia Documentation
-
-A scripted walkthrough explaining a technical concept, paired with a short demo video.
-
-**What this shows:**
-
-* Instructional design skills
-* Comfort with asynchronous communication
-* Ability to explain processes to non-technical audiences
-
----
-
-### 5. Plain-Language Writing (Style Guide Sample)
-
-A deliberately simple explanation of a technical idea, written to meet strict plain-language and style constraints.
-
-**What this shows:**
-
-* Adaptability of tone and complexity
-* Adherence to style guidelines
-* Mastery of clarity over complexity
-
----
-
-### 6. Information Architecture
-
-A sitemap and structural breakdown for a sample product, focused on content organization and user goals.
-
-**What this shows:**
-
-* Systems thinking
-* Content strategy skills
-* Collaboration-ready documentation for designers and developers
+* Product Documentation - Getting Started with Real-Time Collaboration in Notion: Comments, Mentions, and Shared Views
+* UX Writing - Microcopy Samples: Designing Error Messages for a Password Reset Flow
+* Infographics - How Data Moves Through a Simple Web App
+* Video Script + Demo - How GitHub Pull Requests Work (Explained for Non-Developers)
+* Following a style guide - Explaining API Rate Limits (Using an ATM Analogy)
+* Information Architecture - Site Map for a Mental Health Check-In App
 
 ---
 
