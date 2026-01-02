@@ -1,6 +1,6 @@
 Hi my name is Iyanu and this is my technical writing portfolio :)
 
-This portfolio is a collection of samples designed to demonstrate how I approach technical writing as a practice rooted in **clarity, structure, and user empathy**. Each piece focuses on a different core skill required of technical writers working with product, engineering, design, and marketing teams.
+This portfolio is a collection of samples designed to demonstrate how I approach technical writing as a practice rooted in clarity, structure, and user empathy. Each piece focuses on a different core skill required of technical writers working with product, engineering, design, and marketing teams.
 
 This portfolio highlights how I adapt my tone for different audiences, and choose formats that best support understanding.
 
@@ -8,12 +8,12 @@ This portfolio highlights how I adapt my tone for different audiences, and choos
 
 # Table of Contents
 
-* Product Documentation - Getting Started with Real-Time Collaboration in Notion: Comments, Mentions, and Shared Views
-* UX Writing - Microcopy Samples: Designing Error Messages for a Password Reset Flow
-* Infographics - How Data Moves Through a Simple Web App
-* Video Script + Demo - How GitHub Pull Requests Work (Explained for Non-Developers)
-* Following a style guide - Explaining API Rate Limits (Using an ATM Analogy)
-* Information Architecture - Site Map for a Mental Health Check-In App
+* [Product Documentation - Getting Started with Real-Time Collaboration in Notion: Comments, Mentions, and Shared Views](https://github.com/Ewa-create/tech-docs/wiki/Getting-Started-with-Real%E2%80%90Time-Collaboration-in-Notion:-Comments,-Mentions,-and-Shared-Views)
+* [UX Writing - Microcopy Samples: Error Messages for a Password Reset Flow](https://github.com/Ewa-create/tech-docs/wiki/Microcopy-Samples:-Error-Messages-for-a-Password-Reset-Flow)
+* [Infographics: How Data Moves Through a Simple Web App](https://github.com/Ewa-create/tech-docs/wiki/Infographics:-How-Data-Moves-Through-a-Simple-Web-App-(Informal))
+* [Video Script & Demo: How GitHub Pull Requests Work (Explained for Non-Developers)](https://github.com/Ewa-create/tech-docs/wiki/Video-Script-&-Demo:-How-GitHub-Pull-Requests-Work-(Explained-for-Non%E2%80%90Developers))
+* [Following a style guide: Explaining API Rate Limits Using an ATM Analogy](https://github.com/Ewa-create/tech-docs/wiki/Following-a-style-guide:-Explaining-API-Rate-Limits-Using-an-ATM-Analogy)
+* [Information Architecture: Site Map for a Mental Health Check-In App](https://github.com/Ewa-create/tech-docs/wiki/Information-Architecture:-Site-Map-for-a-Mental-Health-Check%E2%80%90In-App)
 
 ---
 
@@ -27,6 +27,6 @@ This portfolio highlights how I adapt my tone for different audiences, and choos
 
 ## About Me
 
-I bring several years of experience writing and editing SEO-driven content for digital products and services. I’m now applying that foundation to technical writing, with a focus on documentation that is **useful, readable, and grounded in real user needs**.
+I bring several years of experience writing and editing SEO-driven content for digital products and services. I’m now applying that foundation to technical writing, with a focus on documentation that is useful, readable, and grounded in real user needs.
 
 If you have questions about any sample or would like to discuss how I work, feel free to [reach out on LinkedIn](https://www.linkedin.com/in/iyanuoluwa-fesobi/).
