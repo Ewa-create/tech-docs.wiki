@@ -45,7 +45,14 @@ At an ATM:
 With an API:
 
 * Your request is rejected
-* An error response is returned
+* An error response is returned. The common response is **HTTP 429 – Too Many Requests**. However, different platforms have different ways of indicating that this error response.
 
-A common response is **HTTP 429 – Too Many Requests**. However, different platforms have different ways of indicating that this error response.
+Below is an error message from ChatGPT after hitting the free plan limit for GPT-5:
 
+<!-- This is a comment HTML stye ![ChatGPT Free plan limit for GPT -5 error message](https://github.com/Ewa-create/tech-docs/blob/main/Chat%20GPT%20limit%20error%20message.png) -->
+
+<img src="https://github.com/Ewa-create/tech-docs/blob/main/Chat%20GPT%20limit%20error%20message.png" width="800" height="50"> \
+
+Finally, 
+ATM limits reset after a set period.
+API limits reset in the same way.
