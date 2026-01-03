@@ -3,7 +3,7 @@
 # What is an API Rate Limit?
 
 An API rate limit restricts how frequently requests can be made to an API. 
-This guide explains rate limits using an ATM example to show how limits work in practice.
+This guide explains rate limits using an ATM analogy to show how limits work in practice.
 
 ## Why Rate Limits Exist
 APIs receive requests from many users and applications at the same time.
