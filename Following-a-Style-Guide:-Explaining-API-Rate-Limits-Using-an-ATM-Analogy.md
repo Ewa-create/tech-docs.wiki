@@ -26,14 +26,11 @@ API rate limits help ensure that a service:
 To make this more tangible, we can compare API rate limits to something many people use every day: an ATM.
 
 ## The ATM Analogy
-An API can be compared to an Automated Teller Machine (ATM). At an ATM, you can withdraw money, check your balance, transfer funds, etc.
-Each action takes system resources. API requests use resources similarly.
-
-ATMs typically have daily withdrawal limits set by the bank to keep the system running smoothly.
+An API can be compared to an Automated Teller Machine (ATM). ATMs typically have daily withdrawal limits per individual.
 
 For example, an ATM may only allow you to withdraw up to $10,000 per day and $1,000 in a single transaction.
 
-This prevents the bank from being overwhelmed by too many withdrawal requests at once. It ensures cash is available to more customers by preventing any one person from withdrawing too much, and it limits a customer's losses in the event that a thief is the one withdrawing money from their account.
+This prevents the bank from being overwhelmed by too many withdrawal requests at once. It also ensures cash is available to more customers by preventing any one person from withdrawing too much, and it limits a customer's losses in the event that a thief is the one withdrawing money from their account.
 
 Similarly, API rate limits can look something like this: 
 
@@ -49,13 +46,13 @@ Requests per day | 10,000 requests
 
 At an ATM:
 
-* Your transaction is declined
+* The machine declines your transaction
 * A message explains why
 
 With an API:
 
-* Your request is rejected
-* An error response is returned. The common response is **HTTP 429 – Too Many Requests**. However, different platforms have different ways of indicating this error response.
+* The system rejects your request
+* The system returns an error response. The common response is **HTTP 429 – Too Many Requests**. However, different platforms have different ways of indicating this error.
 
 Below is an error message from ChatGPT after hitting the free plan limit for GPT-5:
 
