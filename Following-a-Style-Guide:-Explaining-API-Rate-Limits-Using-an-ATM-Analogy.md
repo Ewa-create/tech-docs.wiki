@@ -11,7 +11,7 @@ This guide explains rate limits using an ATM analogy to show how they work in pr
 APIs receive requests from many users and applications at the same time.
 Without limits, too many requests can slow the system or cause outages. 
 
-Sometimes, excessive requests are part of a deliberate cyberattack known as DDOS (Distributed Denial of Service). A DDOS attack overwhelms a service with excessive traffic, making it unavailable to legitimate users.
+Sometimes, excessive requests are part of a cyberattack known as DDOS (Distributed Denial of Service). A DDOS attack overwhelms a service with excessive traffic, making it unavailable to legitimate users.
 
 API rate limits help ensure that a service:
 
