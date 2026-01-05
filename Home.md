@@ -27,6 +27,6 @@ This portfolio highlights how I adapt my tone for different audiences, and choos
 
 ## About Me
 
-I bring several years of experience writing and editing SEO-driven content for digital products and services. I’m now applying that foundation to technical writing, with a focus on documentation that is useful, readable, and grounded in real user needs.
+I bring several years of experience writing and editing SEO-driven content for digital products and services. I’m now applying that foundation to technical writing, creating documentation, guides, and other content that is useful, readable, and focused on real user needs.
 
 If you have questions about any sample or would like to discuss how I work, feel free to [reach out on LinkedIn](https://www.linkedin.com/in/iyanuoluwa-fesobi/).
