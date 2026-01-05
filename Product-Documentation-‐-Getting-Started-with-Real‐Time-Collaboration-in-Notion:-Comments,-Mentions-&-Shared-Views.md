@@ -1,4 +1,4 @@
-Read time: 4-5 mins
+Read time: 3-4 mins
 > Disclaimer: This is example product documentation and help content for a personal portfolio. Iyanuoluwa Fesobi is not affiliated with Notion in any way. This is for example purposes only. 
 
 # Table of Contents
@@ -144,15 +144,15 @@ They may not have access to the page or database. Refresh your page, and double-
 
 Permissions may be set to view-only, or individual access overrides workspace defaults. Check the page’s Share settings and adjust permissions for each collaborator.
 
-Why aren’t changes showing up in real time?
+### Why aren’t changes showing up in real time?
 
-### Notion updates live, but sync delays can occur due to connectivity issues. Try refreshing the page, and make sure you’re online.
+Notion updates live, but sync delays can occur due to connectivity issues. Try refreshing the page, and make sure you’re online.
 
-How do I avoid accidentally missing updates?
+### How do I avoid accidentally missing updates?
 
-### Use mentions for relevant collaborators, regularly check the comments section, and keep shared views organized with clear naming and filters.
+Use mentions for relevant collaborators, regularly check the comments section, and keep shared views organized with clear naming and filters.
 
-> If comments, mentions, or edits still don’t appear, check version history or consult [Notion support] for deeper issues.
+> If comments, mentions, or edits still don’t appear, check version history or consult [Notion support](here.com) for deeper issues.
 
 ## Where to Go Next in Notion
 
