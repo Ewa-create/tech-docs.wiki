@@ -10,7 +10,7 @@ This portfolio highlights how I adapt my tone for different audiences, and choos
 
 * [Product Documentation - Getting Started with Real-Time Collaboration in Notion: Comments, Mentions, and Shared Views](https://github.com/Ewa-create/tech-docs/wiki/Getting-Started-with-Real%E2%80%90Time-Collaboration-in-Notion:-Comments,-Mentions,-and-Shared-Views)
 * [UX Writing (Microcopy Samples): Error Messages for a Password Reset Flow](https://github.com/Ewa-create/tech-docs/wiki/Microcopy-Samples:-Error-Messages-for-a-Password-Reset-Flow)
-* [Infographics: How Data Moves Through a Simple Web App](https://github.com/Ewa-create/tech-docs/wiki/Infographics:-How-Data-Moves-Through-a-Simple-Web-App-(Informal))
+* [Infographics: How a Web Search Request Moves Through a Web Application](https://github.com/Ewa-create/tech-docs/wiki/Infographics:-How-a-Web-Search-Request-Moves-Through-a-Web-Application)
 * [Video Script & Demo: How GitHub Pull Requests Work (Explained for Non-Developers)](https://github.com/Ewa-create/tech-docs/wiki/Video-Script-&-Demo:-How-GitHub-Pull-Requests-Work-(Explained-for-Non%E2%80%90Developers))
 * [Following a Style Guide: Explaining API Rate Limits Using an ATM Analogy](https://github.com/Ewa-create/tech-docs/wiki/Following-a-style-guide:-Explaining-API-Rate-Limits-Using-an-ATM-Analogy)
 * [Information Architecture: Site Map for a Mental Health Check-In App](https://github.com/Ewa-create/tech-docs/wiki/Information-Architecture:-Site-Map-for-a-Mental-Health-Check%E2%80%90In-App)
