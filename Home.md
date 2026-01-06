@@ -8,7 +8,7 @@ This portfolio highlights how I adapt my tone for different audiences, and choos
 
 # Table of Contents
 
-* [Product Documentation - Getting Started with Real-Time Collaboration in Notion: Comments, Mentions, and Shared Views](https://github.com/Ewa-create/tech-docs/wiki/Getting-Started-with-Real%E2%80%90Time-Collaboration-in-Notion:-Comments,-Mentions,-and-Shared-Views)
+* [Product Documentation - Getting Started with Real-Time Collaboration in Notion: Comments, Mentions, and Shared Views](https://github.com/Ewa-create/tech-docs/wiki/Product-Documentation-%E2%80%90-Getting-Started-with-Real%E2%80%90Time-Collaboration-in-Notion:-Comments,-Mentions-&-Shared-Views)
 * [UX Writing (Microcopy Samples): Error Messages for a Password Reset Flow](https://github.com/Ewa-create/tech-docs/wiki/Microcopy-Samples:-Error-Messages-for-a-Password-Reset-Flow)
 * [Infographics: How a Web Search Request Moves Through a Web Application](https://github.com/Ewa-create/tech-docs/wiki/Infographics:-How-a-Web-Search-Request-Moves-Through-a-Web-Application)
 * [Video Script & Demo: How GitHub Pull Requests Work (Explained for Non-Developers)](https://github.com/Ewa-create/tech-docs/wiki/Video-Script-&-Demo:-How-GitHub-Pull-Requests-Work-(Explained-for-Non%E2%80%90Developers))
