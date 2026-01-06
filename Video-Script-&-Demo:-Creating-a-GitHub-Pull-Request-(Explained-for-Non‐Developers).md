@@ -3,7 +3,7 @@
 ## Video 1: Before You Create a GitHub Pull Request
 <div align="left"> 
 	<a href="https://www.loom.com/share/c51f70040f174fa39fab5b85e5e1e203"> 
-		<img src="https://github.com/Ewa-create/tech-docs/blob/main/Thumbnail.jpg" style="width:50%;"> 
+		<img src="https://github.com/Ewa-create/tech-docs/blob/main/Thumbnail.jpg" style="width:100%;"> 
 	</a> 
 </div>
 
