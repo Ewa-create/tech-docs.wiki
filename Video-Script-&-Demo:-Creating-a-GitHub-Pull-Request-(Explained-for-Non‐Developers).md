@@ -57,3 +57,9 @@ _Read time: 3 mins_
 **3:57:** Now once all these pieces are in place, we can focus on creating our pull request on GitHub. 
 
 ## Video 2: Creating a Pull Request on GitHub
+_Watch time_: 14 mins
+<div align="left"> 
+	<a [href="https://youtu.be/EiBKJiQv9fg"> 
+<img src="https://github.com/Ewa-create/tech-docs/blob/main/Thumbnail.jpg" style="width:100%;"> 
+	</a> 
+</div>
