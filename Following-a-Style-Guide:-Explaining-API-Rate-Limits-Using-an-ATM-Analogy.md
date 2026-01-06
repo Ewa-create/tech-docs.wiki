@@ -1,6 +1,6 @@
 *Read time: 2 minutes*
 
-> *This is a deliberately simple explanation of a technical idea, written to meet strict plain-language and style constraints. It is written following one of JPDocu School of Technical Writing [style guides](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/Sample%20Style%20Guide.pdf).*
+> *This is a deliberately simple explanation of a technical idea, written to meet strict plain-language and style constraints. It is written following one of JPDocu School of Technical Writing [style guides](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/Sample%20Style%20Guide.pdf).* It is also written following the DITA structure for a 'concept' topic.
 
 # What is an API Rate Limit?
 
