@@ -13,7 +13,7 @@ This portfolio highlights how I adapt my tone for different audiences, and choos
 * [Infographics: How a Web Search Request Moves Through a Web Application](https://github.com/Ewa-create/tech-docs/wiki/Infographics:-How-a-Web-Search-Request-Moves-Through-a-Web-Application)
 * [Video Script & Demo: How GitHub Pull Requests Work (Explained for Non-Developers)](https://github.com/Ewa-create/tech-docs/wiki/Video-Script-&-Demo:-How-GitHub-Pull-Requests-Work-(Explained-for-Non%E2%80%90Developers))
 * [Following a Style Guide: Explaining API Rate Limits Using an ATM Analogy](https://github.com/Ewa-create/tech-docs/wiki/Following-a-style-guide:-Explaining-API-Rate-Limits-Using-an-ATM-Analogy)
-* [Information Architecture: Site Map for a Mental Health Check-In App](https://github.com/Ewa-create/tech-docs/wiki/Information-Architecture:-Site-Map-for-a-Mental-Health-Check%E2%80%90In-App)
+* [Information Architecture: Site Map for a Mental Health Check-In App](https://github.com/Ewa-create/tech-docs/wiki/Information-Architecture-Diagram:-Site-Map-for-a-Mental-Health-Check%E2%80%90In-App)
 
 ---
 
