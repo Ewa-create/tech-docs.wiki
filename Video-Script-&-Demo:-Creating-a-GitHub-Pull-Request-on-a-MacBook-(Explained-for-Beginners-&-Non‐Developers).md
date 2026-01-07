@@ -5,7 +5,7 @@
 _Watch Time: 3 Mins_ 
 <div align="left"> 
 	<a href="https://www.youtube.com/watch?v=EqhKsjZDQWA"> 
-		<img src="https://github.com/Ewa-create/tech-docs/blob/main/Thumbnail.jpg" style="width:100%;"> 
+		<img src="https://github.com/Ewa-create/tech-docs/blob/main/Thumbnail%201.png" style="width:100%;"> 
 	</a> 
 </div> 
 
@@ -46,7 +46,7 @@ _Read time: 1 min_
 _Watch time_: 14 mins
 <div align="left"> 
 	<a href="https://www.youtube.com/watch?v=EiBKJiQv9fg"> 
-<img src="https://github.com/Ewa-create/tech-docs/blob/main/PR%20Image.png" style="width:100%;"> 
+<img src="https://github.com/Ewa-create/tech-docs/blob/main/Thumbnail%202.png" style="width:100%;"> 
 	</a> 
 </div>
 
