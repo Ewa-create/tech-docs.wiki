@@ -1,45 +1,33 @@
-> This is a sample documentation for a fictional blog posts API
+> This is a sample documentation for a fictional blog posts API that allows developers to create, retrieve, update, and delete blog posts for a simple content-driven web application.  
 
-## Overview
-The Blog Posts API allows developers to create, retrieve, update, and delete blog posts for a simple content-driven web application.  
-It is designed for products that need to manage written content such as blogs, newsletters, or knowledge bases.
 
-All requests and responses use JSON.
 
-## Base URL
-https://api.example.com/v1
+# Getting Started
 
-## Authentication
-This API uses **Bearer token authentication**.
+* Obtain an API key from your dashboard
 
-Include your API key in the `Authorization` header for every request.
+* Add the key to the `Authorization` header
 
-`Authorization: Bearer YOUR_API_KEY`
+* Make your first request using the `/posts` endpoint
 
-Requests without a valid API key will return a `401 Unauthorized` response.
+**Base URL:** https://api.iyanu.com/v1
 
 ---
 
 ## Create a Blog Post
 Creates a new blog post.
 
-`POST /posts`
+Endpoint: `POST /posts`
 
-### Headers
-```json
-{
-  "Authorization": "Bearer YOUR_API_KEY",
-  "Content-Type": "application/json"
-}
-```
+### Request
 
-### Request Body
-```json
-{
-  "title": "Understanding APIs",
-  "content": "APIs allow applications to communicate with each other..."
-}
+```bash
+  curl -X POST "https://api.iyanu.com/v1/posts" \
+  -H "Authorization: Bearer YOUR_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"title": "Understanding APIs", "content": "APIs allow applications to communicate with each other."}'
 ```
+### 
 
 ### Response
 ```json
@@ -55,13 +43,12 @@ Creates a new blog post.
 
 Returns a list of all blog posts.
 
-`GET /posts`
+Endpoint: `GET /posts`
 
-### Header
-```json
-{
-  "Authorization": "Bearer YOUR_API_KEY"
-}
+### Request
+```bash
+curl -X GET "https://api.iyanu.com/v1/posts" \
+  -H "Authorization: Bearer YOUR_API_KEY"
 ```
 
 ### Response
@@ -84,14 +71,14 @@ Returns a list of all blog posts.
 
 Returns a specific blog post by ID.
 
-GET `/posts/{id}`
+Endpoint: `GET /posts/{id}`
 
-### Header
-```json
-{
-  "Authorization": "Bearer YOUR_API_KEY"
-}
+### Request
+```bash
+curl -X GET "https://api.iyanu.com/v1/posts/post_12345" \
+  -H "Authorization: Bearer YOUR_API_KEY"
 ```
+
 ### Response
 ```json
 {
@@ -106,22 +93,16 @@ GET `/posts/{id}`
 
 Updates an existing blog post.
 
-`PUT /posts/{id}`
+Endpoint: `PUT /posts/{id}`
 
-### Headers
-```json
-{
-  "Authorization": "Bearer YOUR_API_KEY",
-  "Content-Type": "application/json"
-}
+### Request
+```bash
+curl -X PUT "https://api.iyanu.com/v1/posts/post_12345" \
+  -H "Authorization: Bearer YOUR_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"title": "Understanding REST APIs", "content": "REST APIs use standard HTTP methods for communication."}'
 ```
-### Request Body
-```json
-{
-  "title": "Understanding REST APIs",
-  "content": "REST APIs use standard HTTP methods for communication..."
-}
-```
+
 ### Response
 ```json
 {
@@ -136,13 +117,12 @@ Updates an existing blog post.
 
 Deletes a blog post permanently.
 
-`DELETE /posts/{id}`
+Endpoint: `DELETE /posts/{id}`
 
-### Header
-```json
-{
-  "Authorization": "Bearer YOUR_API_KEY"
-}
+### Request
+```bash
+curl -X DELETE "https://api.iyanu.com/v1/posts/post_12345" \
+  -H "Authorization: Bearer YOUR_API_KEY"
 ```
 
 ### Response
@@ -160,13 +140,10 @@ All error responses follow a consistent structure.
   "message": "Invalid API key provided."
 }
 ```
-## Getting Started
+## Note
 
-* Obtain an API key
+* This API uses **Bearer token authentication**.
 
-* Add the key to the `Authorization` header
+* Include your API key in the `Authorization` header for every request.
 
-* Make your first request using the /posts endpoint
-
-
-
+* Requests without a valid API key will return a `401 Unauthorized` response.
