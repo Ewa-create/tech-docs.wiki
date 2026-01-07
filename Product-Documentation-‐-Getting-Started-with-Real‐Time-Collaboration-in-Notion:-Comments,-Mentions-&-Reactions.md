@@ -1,5 +1,5 @@
 Read time: 3-4 mins
-> Disclaimer: This is example product documentation and help content for a personal portfolio. Iyanuoluwa Fesobi is not affiliated with Notion in any way. This is for example purposes only. 
+> Disclaimer: This is sample product documentation and help content for a personal portfolio. Iyanuoluwa Fesobi is not affiliated with Notion in any way. This is for example purposes only. 
 
 # Table of Contents
 
