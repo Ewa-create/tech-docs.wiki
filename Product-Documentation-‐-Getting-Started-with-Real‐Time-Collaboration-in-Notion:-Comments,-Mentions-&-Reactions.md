@@ -77,7 +77,7 @@ To reply, click on the comment and type your response in the reply field.
 
 ###### Figure 4. Replying to a Comment
 
-![Image of comment response in notion](https://github.com/Ewa-create/tech-docs/blob/main/Notion/Comments_sidebar_resolve.jpeg)
+![Image of comment response in notion](https://github.com/Ewa-create/tech-docs/blob/main/Notion/Replying%20to%20a%20comment.png)
 
 To mark a comment/discussion as resolved, hover over it and tick the ✔️ icon that appears. Resolved comments are archived but can be viewed in version history.
 
