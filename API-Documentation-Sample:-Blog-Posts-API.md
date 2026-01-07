@@ -1,8 +1,8 @@
-> This is a sample documentation for a fictional blog posts API that allows developers to create, retrieve, update, and delete blog posts for a simple content-driven web application.  
+> **PLEASE READ: This is a sample documentation for a fictional blog posts API that allows developers to create, retrieve, update, and delete blog posts for a simple content-driven web application.**  
 
 
 
-# Getting Started
+# Getting Started (Using Curl)
 
 * Obtain an API key from your dashboard
 
