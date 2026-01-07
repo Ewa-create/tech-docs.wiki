@@ -32,7 +32,7 @@ Read time: 3-4 mins
 # Understanding Real-Time Collaboration in Notion
 In Notion, real-time collaboration means that changes made by any team member are visible to others immediately. When someone adds text, edits a page, or leaves a comment, other collaborators see the update without needing to refresh the page. This ensures that everyone is always working with the most current version of a page or workspace. 
 
-This guide explains how to use comments and mentions in Notion to collaborate with others in real time. You’ll learn how to leave feedback, tag teammates, and keep discussions tied directly to the content you’re working on.
+This guide explains how to use comments, mentions, and reactions in Notion to collaborate with others in real time. You’ll learn how to leave feedback, tag teammates, and keep discussions tied directly to the content you’re working on.
 
 ## Using Comments
 Comments allow collaborators to give feedback, ask questions, or provide context without directly editing content. Comments are attached to a specific block, page, or database entry, keeping discussions organized and relevant.
@@ -168,9 +168,9 @@ To learn how to mention someone in a database, see [this guide](https://www.noti
 
 * **How do I avoid accidentally missing updates?**
 
-    Use mentions for relevant collaborators, regularly check the comments section, and keep your notifications on.
+    Use mentions for relevant collaborators, regularly check the comments section, and turn on notifications for comments and mentions.
 
-> Contact [Notion support](here.com) for any advanced issues.
+> Contact [Notion support](https://www.notion.com/help) for any advanced issues.
 
 ## Where to Go Next in Notion
 
