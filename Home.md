@@ -14,6 +14,8 @@ This portfolio highlights how I adapt my tone for different audiences, and choos
 * [Video Script & Demo: Creating a GitHub Pull Request (Explained for Beginners & Non-Developers)](https://github.com/Ewa-create/tech-docs/wiki/Video-Script-&-Demo:-Creating-a-GitHub-Pull-Request-on-a-MacBook-(Explained-for-Beginners-&-Non%E2%80%90Developers))
 * [Following a Style Guide: Explaining API Rate Limits Using an ATM Analogy](https://github.com/Ewa-create/tech-docs/wiki/Following-a-style-guide:-Explaining-API-Rate-Limits-Using-an-ATM-Analogy)
 * [Information Architecture: Site Map for a Mental Health Check-In App](https://github.com/Ewa-create/tech-docs/wiki/Information-Architecture-Diagram:-Site-Map-for-a-Mental-Health-Check%E2%80%90In-App)
+* [API Documentation Sample: Blog Posts API](https://github.com/Ewa-create/tech-docs/wiki/API-Documentation-Sample:-Blog-Posts-API)
+
 
 ---
 
