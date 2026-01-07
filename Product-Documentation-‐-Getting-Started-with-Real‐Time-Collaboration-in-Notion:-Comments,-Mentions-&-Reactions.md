@@ -7,7 +7,9 @@ Read time: 3-4 mins
 
 2. [Using Comments](#using-comments)
 
-    - [Adding comments to pages and blocks](#adding-comments-to-pages-and-blocks)
+    - [Adding comments to pages](#adding-comments-to-pages)
+
+    - [Adding comments to blocks](#adding-comments-to-blocks)
 
     - [Replying to and resolving comments](#replying-to-and-resolving-comments)
 
