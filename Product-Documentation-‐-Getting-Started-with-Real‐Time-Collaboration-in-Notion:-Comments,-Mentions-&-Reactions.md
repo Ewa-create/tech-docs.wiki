@@ -176,7 +176,7 @@ To learn how to mention someone in a database, see [this guide](https://www.noti
 
 ## Where to Go Next in Notion
 
-- Try advanced comment features such as [database commenting](https://www.notion.com/help/comments-mentions-and-reminders#:~:text=Database%20comments-,Database,-page%20comments) and [rich formatting](https://developers.notion.com/reference/rich-text).
+- Try features such as [database commenting](https://www.notion.com/help/comments-mentions-and-reminders#:~:text=Database%20comments-,Database,-page%20comments) and [rich formatting](https://developers.notion.com/reference/rich-text).
 
 - Experiment with [linked databases and filtered views](https://www.notion.com/help/views-filters-and-sorts) to create tailored workflows.
 
