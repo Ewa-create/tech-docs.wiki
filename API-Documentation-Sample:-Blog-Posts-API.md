@@ -133,13 +133,27 @@ curl -X DELETE "https://api.iyanu.com/v1/posts/post_12345" \
 ```
 
 ## Error Responses
-All error responses follow a consistent structure.
+<html><head></head>
+<body>
+
+HTTP Status | Error Body Example
+-- | --
+401 Unauthorized | { "error": "Unauthorized", "message": "Invalid API key provided." }
+403 Forbidden | { "error": "Forbidden", "message": "You do not have permission to access this resource." }
+404 Not Found | { "error": "Not Found", "message": "Blog post does not exist." }
+429 Too Many Requests | { "error": "Too Many Requests", "message": "Rate limit exceeded. Try again later." }
+
+</body></html>
+All error responses follow a consistent structure. For example:
+
 ```json
 {
-  "error": "Unauthorized",
-  "message": "Invalid API key provided."
-}
+  "error": {
+    "status": 401,
+    "message": "invalid API key provided"
+  }
 ```
+
 ## Note
 
 * This API uses **Bearer token authentication**.
