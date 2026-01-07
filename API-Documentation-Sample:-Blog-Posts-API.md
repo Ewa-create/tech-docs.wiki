@@ -144,7 +144,9 @@ HTTP Status | Error Body Example
 429 Too Many Requests | { "error": "Too Many Requests", "message": "Rate limit exceeded. Try again later." }
 
 </body></html>
+
 All error responses follow a consistent structure. For example:
+
 
 ```json
 {
