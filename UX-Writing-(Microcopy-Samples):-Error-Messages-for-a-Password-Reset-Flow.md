@@ -13,7 +13,7 @@ A returning user forgets their password and attempts to reset it using their ema
  * Check for typos or try a different email
 
 **Why this works**:
- Explains the issue, avoids blame, and offers a clear next step.
+ Explains the issue properly and offers the user a clear next step.
 
 ## Error 2: Password Does Not Meet Requirements
 ### Poor microcopy
@@ -33,7 +33,7 @@ A returning user forgets their password and attempts to reset it using their ema
 * The passwords don’t match. Try entering them again.
 
 **Why this works**:
- Explains the issue and offers a clear next step.
+ Tells the user what has happened in clear language and offers them a clear next step.
 
 ## Error 4: Reset Link Expired
 ### Poor microcopy 
@@ -45,7 +45,7 @@ A returning user forgets their password and attempts to reset it using their ema
  Request a new link to continue.
 
 **Why this works**:
-Clearly explains the issue and offers next step.
+ Tells the user what has happened in clear language and tells them what to do next.
 
 ## Error 5: Too Many Attempts
 ### Poor microcopy
@@ -54,4 +54,4 @@ Clearly explains the issue and offers next step.
 * Too many attempts. Please wait a few minutes before trying again.
 
 **Why this works**:
-Clear and accessible language, explains the issue, and offers next step.
+Uses plain accessible language to explain the issue and tells them how to navigate it.
