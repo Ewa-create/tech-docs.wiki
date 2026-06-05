@@ -54,7 +54,7 @@ With an API:
 * The system rejects your request
 * The system returns an error response. The common response is **HTTP 429 – Too Many Requests**. However, different platforms have different ways of indicating this error.
 
-Below is an error message from ChatGPT after hitting the free plan limit for GPT-5:
+For example, below is an error message from ChatGPT after hitting the free plan limit for GPT-5:
 
 ![ChatGPT Free plan limit for GPT -5 error message](https://github.com/Ewa-create/tech-docs/blob/main/Chat%20GPT%20limit%20error%20message.png)<br>
 
